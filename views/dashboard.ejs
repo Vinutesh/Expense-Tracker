@@ -1,0 +1,17 @@
+<h2 class="text-center">Your Tasks</h2>
+<% if (tasks.length === 0) { %>
+  <p class="text-center text-muted">You have no tasks yet. Add one!</p>
+<% } %>
+<div class="row mt-4">
+  <% tasks.forEach(task => { %>
+    <div class="col-md-4">
+      <div class="card mb-4 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title"><%= task.title %></h5>
+          <p class="card-text"><%= task.description %></p>
+          <p class="card-text"><strong>Amount:</strong> ₹<%= task.amount %></p>
+        </div>
+      </div>
+    </div>
+  <% }) %>
+</div>
